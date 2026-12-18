@@ -1,6 +1,6 @@
 # Route uncertain matches to a reviewer
 
-**Industrial design** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#4007) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#route-uncertain-matches-to-a-reviewer)
+**Industrial design** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#4007)
 
 **Could the best match still be uncertain?** A furniture designer uses search to identify a handle. A high top score can hide a second result that is almost as close.
 
